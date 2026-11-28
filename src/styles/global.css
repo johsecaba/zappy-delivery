@@ -828,8 +828,9 @@ ol {
   }
 }
 
-/* Five cards: 3 + 2, with the short row centered. */
+/* Short last row, centered instead of stuck to the left. */
 @media (min-width: 800px) and (max-width: 1039px) {
+  .card-grid.cols-3:has(> :nth-child(3):last-child) > :last-child,
   .card-grid.cols-5 > :last-child {
     grid-column: 1 / -1;
     justify-self: center;
