@@ -1,6 +1,5 @@
 /**
  * Banners Open Graph 1200×630 para la portada y las tres landings.
- * No toca Zappy Express ni Zappy Business.
  * Uso: node scripts/generate-og-banners.mjs
  */
 import { mkdir, readFile, writeFile } from "node:fs/promises";

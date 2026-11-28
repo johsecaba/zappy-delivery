@@ -14,11 +14,10 @@ export type LandingImage = {
     | "insurance"
     | "home-hero"
     | "corporativa-hero"
-    | "florerias"
+    | "regalos"
     | "cosmetica"
     | "decoracion"
     | "boutiques"
-    | "gourmet"
     | "licores";
   alt: string;
   loading?: "eager" | "lazy";
@@ -275,7 +274,7 @@ export const landings: Landing[] = [
             examplesLabel: "Ejemplos de solicitudes:",
             examples: [
               "Entrega de pedidos de tiendas físicas y online.",
-              "Traslado de regalos, arreglos florales y productos delicados.",
+              "Traslado de regalos y productos delicados.",
               "Entrega de vinos, botellas y estuches con empaque protector.",
               "Distribución de pedidos recurrentes a sus clientes.",
             ],
@@ -643,7 +642,7 @@ export const landings: Landing[] = [
         type: "points",
         heading: "Hay productos que necesitan más atención en cada traslado.",
         paragraphs: [
-          "Arreglos florales, regalos, cosméticos, piezas artesanales o artículos de vidrio: el tipo de producto y su presentación influyen en cómo debe transportarse.",
+          "Regalos, cosméticos, piezas artesanales o artículos de vidrio: el tipo de producto y su presentación influyen en cómo debe transportarse.",
           "Compártanos qué vende, cómo lo empaca y qué cuidados requiere. Evaluamos las condiciones del envío para coordinar una opción de transporte adecuada.",
         ],
         items: [
@@ -697,11 +696,11 @@ export const landings: Landing[] = [
         heading: "Para negocios donde el producto y su presentación importan",
         items: [
           {
-            title: "Florerías y tiendas de regalos",
-            body: "Arreglos, cajas de regalo y detalles que requieren atención a su forma, posición y presentación.",
+            title: "Tiendas de regalos",
+            body: "Cajas de regalo y detalles que requieren atención a su forma, posición y presentación.",
             image: {
-              name: "florerias",
-              alt: "Ramo de flores naranjas y blancas envuelto en papel azul, junto a una caja de regalo con lazo naranja y una planta en maceta.",
+              name: "regalos",
+              alt: "Cajas de regalo envueltas con lazos",
             },
           },
           {
@@ -726,14 +725,6 @@ export const landings: Landing[] = [
             image: {
               name: "boutiques",
               alt: "Bolsa de compras, bolso, lentes de sol, reloj y una caja de regalo, accesorios de una boutique.",
-            },
-          },
-          {
-            title: "Tiendas gourmet y repostería",
-            body: "Productos cuya estabilidad y presentación requieren una evaluación previa del empaque y del vehículo.",
-            image: {
-              name: "gourmet",
-              alt: "Caja de cupcakes, pastel decorado, macarons y un frasco de mermelada de una tienda gourmet.",
             },
           },
           {

@@ -19,7 +19,7 @@ El sitio describe estas tareas:
 - Pagos en la Caja de Seguro Social, certificación de cheques en los bancos y entrega de documentos al Mitradel.
 - Seguimiento de todo el proceso y conductores identificados.
 
-Si el bulto no cabe en la moto, el traslado puede pasar a panel o camión. Ese caso se parece más a [Zappy Business](/servicios/zappy-business) que a la mensajería de documentos.
+Si el bulto no cabe en la moto, el traslado puede pasar a panel o camión. Sigue siendo mensajería corporativa, no el reparto de una tienda.
 
 ## Cheques y la cláusula de los términos
 

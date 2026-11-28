@@ -44,7 +44,7 @@ El contenido no debería desplazarse libremente dentro de la caja.
 
 Rellene los espacios con material apropiado, sin ejercer una presión que pueda dañar el producto. Antes de cerrar, compruebe suavemente si las piezas se mueven.
 
-No realice pruebas que puedan comprometer productos especialmente sensibles, como repostería decorada o arreglos florales.
+No realice pruebas que puedan comprometer productos especialmente sensibles, como piezas decoradas o empaques que no deben deformarse.
 
 ## 5. Revise cierres y posibles derrames
 
@@ -81,7 +81,7 @@ Comparta las dimensiones y fotografías del paquete preparado.
 
 Los productos altos, inestables o muy sensibles al movimiento pueden requerir un vehículo distinto al utilizado para paquetes pequeños convencionales.
 
-Los alimentos, flores y otros productos sensibles a la temperatura necesitan una evaluación adicional. Una caja aislante, por sí sola, no garantiza una temperatura determinada durante todo el recorrido.
+Los alimentos y otros productos sensibles a la temperatura necesitan una evaluación adicional. Una caja aislante, por sí sola, no garantiza una temperatura determinada durante todo el recorrido.
 
 ## Lista de revisión antes de despachar
 

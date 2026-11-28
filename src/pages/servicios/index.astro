@@ -7,7 +7,7 @@ import { organizationNode, breadcrumbNode, graph } from "../../lib/schema";
 
 const title = "Servicios de mensajería y última milla en Panamá | Zappy";
 const description =
-  "Mensajería corporativa, bancaria y para comercios en Panamá, más Zappy Express y Zappy Business.";
+  "Mensajería corporativa, bancaria y para comercios en Panamá.";
 
 const crumbs = [
   { name: "Inicio", path: "/" },
@@ -30,13 +30,13 @@ const jsonLd = graph(
       <p class="eyebrow">Empresas de mensajería en Panamá</p>
       <h1 class="h1">Servicios de courier y última milla.</h1>
       <p class="lede">
-        Mensajería corporativa, bancaria y para comercios, más Zappy Express y
-        Zappy Business. Elija la operación o escríbanos y la armamos con usted.
+        Mensajería corporativa, bancaria y para comercios. Elija la operación o
+        escríbanos y la armamos con usted.
       </p>
     </div>
   </section>
   <section class="band band-linen section">
-    <div class="wrap point-grid">
+    <div class="wrap card-grid cols-3">
       {
         services.map((service) => (
           <a class="card card-white card-lg" href={`/servicios/${service.slug}`}>

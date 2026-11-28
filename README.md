@@ -42,7 +42,8 @@ Si el dominio de salida cambia, actualice `site` en `astro.config.mjs` y `url` e
 ## Dónde está cada cosa
 
 - `src/config/site.ts` — nombre legal, WhatsApp, teléfono, redes, horario de la mensajería (lunes a sábado, 8:00 a.m. a 5:00 p.m.) y TODOs (correo, dirección).
-- `src/data/services.ts` — los seis servicios.
+- `src/data/services.ts` — los tres servicios de mensajería.
+- `src/data/precios.ts` — planes publicados en `/precios`.
 - `src/data/faq.ts` — preguntas y respuestas.
 - `src/data/coverage.ts` — zonas e interior.
 - `src/content/blog/` — artículos (content collection).

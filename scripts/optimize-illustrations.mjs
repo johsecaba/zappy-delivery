@@ -19,11 +19,10 @@ const names = {
   insurance: "insurance",
   "home-hero": "home-hero",
   "corporativa-hero": "corporativa-hero",
-  "prod-florerias": "florerias",
+  "prod-regalos": "regalos",
   "prod-cosmetica": "cosmetica",
   "prod-decoracion": "decoracion",
   "prod-boutiques": "boutiques",
-  "prod-gourmet": "gourmet",
   "prod-licores": "licores",
 };
 

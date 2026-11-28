@@ -16,7 +16,7 @@ export const faqs: FaqItem[] = [
   {
     question: "¿La mensajería en la ciudad es en moto?",
     answer:
-      "Sí. En Panamá, la mensajería urbana de Zappy es en moto: documentos, comercios y Zappy Express. Cuando la carga no cabe en una moto, o el destino es el interior, el traslado puede ir en panel o camión.",
+      "Sí. En Panamá, la mensajería urbana de Zappy es en moto: documentos y comercios. Cuando la carga no cabe en una moto, o el destino es el interior, el traslado puede ir en panel o camión.",
   },
   {
     question: "¿Cuál es la cobertura en la Ciudad de Panamá?",
@@ -37,11 +37,6 @@ export const faqs: FaqItem[] = [
     question: "¿Cómo se comprueba que una entrega se hizo?",
     answer:
       "En entregas a comercios, Zappy describe validación de recolectas y entregas con fotos, seguimiento en su sistema logístico y avisos de casos especiales o entregas realizadas. Además, el usuario cuenta con un tablero de control para monitorear la operación.",
-  },
-  {
-    question: "¿Qué diferencia hay entre Zappy Express y Zappy Business?",
-    answer:
-      "Zappy Express es paquetes individuales a múltiples destinos: de la sucursal al cliente final, con guía individual. Zappy Business es múltiples paquetes a un mismo destino: del almacén a las sucursales, con recolecta, horarios preestablecidos y traslados dentro de la red de tiendas.",
   },
   {
     question: "¿Qué es ZappyPoints?",

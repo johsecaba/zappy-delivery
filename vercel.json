@@ -28,12 +28,12 @@
     },
     {
       "source": "/borrador-de-servicios",
-      "destination": "/servicios/zappy-express",
+      "destination": "/servicios/entregas-comercios-ecommerce",
       "permanent": true
     },
     {
       "source": "/copia-de-borrador-de-servicios1",
-      "destination": "/servicios/zappy-business",
+      "destination": "/servicios/mensajeria-corporativa",
       "permanent": true
     },
     {
@@ -83,7 +83,7 @@
     },
     {
       "source": "/copia-de-servicio-zappy-express",
-      "destination": "/servicios/zappy-express",
+      "destination": "/servicios/entregas-comercios-ecommerce",
       "permanent": true
     },
     {
@@ -138,6 +138,26 @@
     },
     {
       "source": "/servicios/traslados-panel-camion/",
+      "destination": "/servicios/mensajeria-corporativa",
+      "permanent": true
+    },
+    {
+      "source": "/servicios/zappy-express",
+      "destination": "/servicios/entregas-comercios-ecommerce",
+      "permanent": true
+    },
+    {
+      "source": "/servicios/zappy-express/",
+      "destination": "/servicios/entregas-comercios-ecommerce",
+      "permanent": true
+    },
+    {
+      "source": "/servicios/zappy-business",
+      "destination": "/servicios/mensajeria-corporativa",
+      "permanent": true
+    },
+    {
+      "source": "/servicios/zappy-business/",
       "destination": "/servicios/mensajeria-corporativa",
       "permanent": true
     }

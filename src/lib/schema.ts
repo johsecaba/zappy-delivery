@@ -1,6 +1,7 @@
 import { site, absoluteUrl, siteSummary } from "../config/site";
 import { interiorCities } from "../data/coverage";
 import type { FaqItem } from "../data/faq";
+import { plans, pricingDescription, tracking, trackingLabel } from "../data/precios";
 import { services, type Service } from "../data/services";
 import { isNoindexPath } from "../config/indexing.mjs";
 
@@ -144,6 +145,70 @@ export function breadcrumbNode(items: { name: string; path: string }[]) {
 
 export function serviceNode(service: Service) {
   return serviceEntity(service);
+}
+
+/** Ofertas de /precios. Solo los montos publicados, sin tarifas adicionales. */
+export function pricingNode() {
+  const url = absoluteUrl("/precios");
+  return {
+    "@type": "Service",
+    name: "Mensajería corporativa",
+    serviceType: "Mensajería corporativa",
+    description: pricingDescription,
+    url,
+    provider: { "@id": organizationId },
+    areaServed: { "@type": "Country", name: site.country },
+    offers: plans.map((plan) => {
+      const priceSpecification: object[] = [
+        {
+          "@type": "UnitPriceSpecification",
+          price: plan.monthly.amount,
+          priceCurrency: plan.monthly.currency,
+          unitText: "MONTH",
+          name: "Cuota mensual",
+        },
+      ];
+      if (plan.perDiligencia) {
+        priceSpecification.push({
+          "@type": "UnitPriceSpecification",
+          price: plan.perDiligencia.amount,
+          priceCurrency: plan.perDiligencia.currency,
+          unitText: "diligencia",
+          name: "Tarifa/diligencia",
+        });
+      }
+      if (plan.promoPrice) {
+        priceSpecification.push({
+          "@type": "UnitPriceSpecification",
+          price: plan.promoPrice.amount,
+          priceCurrency: plan.promoPrice.currency,
+          unitText: plan.promoPrice.unitText,
+          name: "Promo cliente nuevo",
+        });
+      }
+      const description = [
+        `Cuota mensual ${plan.monthly.display}.`,
+        `Diligencias: ${plan.diligencias}.`,
+        plan.perDiligencia ? `Tarifa/diligencia ${plan.perDiligencia.display}.` : "",
+        `Tipo de envío: ${plan.shipping}`,
+        `Evidencia: ${plan.evidence}`,
+        `Retorno: ${plan.returns}`,
+        `${trackingLabel}: ${tracking}`,
+        `Promo cliente nuevo: ${plan.promo.join(" ")}`,
+      ]
+        .filter(Boolean)
+        .join(" ");
+      return {
+        "@type": "Offer",
+        name: plan.name,
+        url,
+        price: plan.monthly.amount,
+        priceCurrency: plan.monthly.currency,
+        description,
+        priceSpecification,
+      };
+    }),
+  };
 }
 
 export function faqNode(items: FaqItem[], path?: string) {

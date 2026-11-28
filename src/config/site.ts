@@ -85,7 +85,7 @@ export function whatsappHref(message: string = site.whatsappMessage): string {
 
 /**
  * Dos oraciones citables: quién es Zappy, qué hace, dónde y cómo contactarlo.
- * Usa solo datos publicados (sin correo, calle ni tarifas).
+ * Usa solo datos publicados (sin correo ni calle). Las cuotas están en /precios.
  * El horario de la mensajería corporativa está en serviceHours.
  */
 export function siteSummary(): string {
