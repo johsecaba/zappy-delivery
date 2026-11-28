@@ -1,7 +1,7 @@
 import { site, absoluteUrl, siteSummary } from "../config/site";
 import { interiorCities } from "../data/coverage";
 import type { FaqItem } from "../data/faq";
-import { plans, pricingDescription, tracking, trackingLabel } from "../data/precios";
+import { customPlan, plans, pricingDescription, tracking, trackingLabel } from "../data/precios";
 import { services, type Service } from "../data/services";
 import { isNoindexPath } from "../config/indexing.mjs";
 
@@ -150,15 +150,7 @@ export function serviceNode(service: Service) {
 /** Ofertas de /precios. Solo los montos publicados, sin tarifas adicionales. */
 export function pricingNode() {
   const url = absoluteUrl("/precios");
-  return {
-    "@type": "Service",
-    name: "Mensajería corporativa",
-    serviceType: "Mensajería corporativa",
-    description: pricingDescription,
-    url,
-    provider: { "@id": organizationId },
-    areaServed: { "@type": "Country", name: site.country },
-    offers: plans.map((plan) => {
+  const pricedOffers = plans.map((plan) => {
       const priceSpecification: object[] = [
         {
           "@type": "UnitPriceSpecification",
@@ -207,7 +199,24 @@ export function pricingNode() {
         description,
         priceSpecification,
       };
-    }),
+    });
+  return {
+    "@type": "Service",
+    name: "Mensajería corporativa",
+    serviceType: "Mensajería corporativa",
+    description: pricingDescription,
+    url,
+    provider: { "@id": organizationId },
+    areaServed: { "@type": "Country", name: site.country },
+    offers: [
+      ...pricedOffers,
+      {
+        "@type": "Offer",
+        name: customPlan.name,
+        url,
+        description: [customPlan.lead, ...customPlan.questions].join(" "),
+      },
+    ],
   };
 }
 

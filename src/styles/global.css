@@ -727,19 +727,27 @@ ol {
 
 .plan-grid {
   display: grid;
+  grid-template-columns: minmax(0, 1fr);
   gap: 28px 16px;
   margin-top: 32px;
+  align-items: stretch;
 }
 
 .plan-card {
   position: relative;
   overflow: visible;
-  height: 100%;
-  container-type: inline-size;
-  display: flex;
-  flex-direction: column;
+  display: grid;
+  grid-template-rows: subgrid;
+  grid-row: span 4;
+  gap: 10px;
+  align-content: start;
   padding-left: 20px;
   padding-right: 20px;
+  border-width: 2px;
+}
+
+.plan-card > * {
+  min-width: 0;
 }
 
 .plan-card.is-highlighted,
@@ -769,16 +777,29 @@ ol {
   min-height: 1.33em;
 }
 
+.plan-price-slot {
+  container-type: inline-size;
+  width: 100%;
+  min-width: 0;
+}
+
 .plan-card .plan-price {
   display: flex;
   align-items: baseline;
   gap: 0.25em;
   white-space: nowrap;
   margin: 4px 0 8px;
+  min-height: 1.05em;
   font-size: clamp(2.5rem, 10cqi, 3rem);
   font-weight: 700;
   line-height: 1.05;
   letter-spacing: -0.03em;
+}
+
+@container (max-width: 270px) {
+  .plan-card .plan-price {
+    font-size: clamp(2.15rem, 14.5cqi, 2.5rem);
+  }
 }
 
 .plan-card .plan-price span {
@@ -793,13 +814,40 @@ ol {
   width: 100%;
   margin-top: 4px;
   min-height: 48px;
-  white-space: nowrap;
+  white-space: normal;
+  text-align: center;
+  text-wrap: balance;
 }
 
-.plan-card .plan-rows {
+.plan-card .plan-rows,
+.plan-card .plan-custom {
   margin: 8px 0 0;
   padding-top: 20px;
   border-top: 1px solid var(--color-hairline);
+  align-self: stretch;
+}
+
+.plan-custom {
+  display: grid;
+  align-content: start;
+  gap: 12px;
+}
+
+.plan-custom-lead {
+  font-weight: 500;
+}
+
+.plan-custom ul {
+  display: grid;
+  gap: 10px;
+  margin: 0;
+  padding-left: 1.15em;
+  list-style: disc;
+}
+
+.plan-custom li {
+  font-size: var(--text-body);
+  line-height: 1.43;
 }
 
 .plan-rows dt {
@@ -825,10 +873,27 @@ ol {
   margin: 0;
 }
 
-@media (min-width: 900px) {
+@media (min-width: 720px) {
   .plan-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 1180px) {
+  .plan-grid-4 {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+
+  .plan-grid-4 .plan-card > h3 {
+    min-height: calc(1.33em * 2);
+  }
+
+  .plan-grid-4 .plan-card > .plan-cta {
+    min-height: 64px;
+  }
+
+  .plan-grid-promo {
     grid-template-columns: repeat(3, minmax(0, 1fr));
-    align-items: stretch;
   }
 }
 
