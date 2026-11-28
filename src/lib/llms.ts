@@ -3,7 +3,7 @@ import { categories } from "../data/blog";
 import { cityZones, interiorCities } from "../data/coverage";
 import { faqs } from "../data/faq";
 import { landings } from "../data/landings";
-import { plans, promoHeading, promoNote, tracking, trackingLabel } from "../data/precios";
+import { customPlan, plans, promoHeading, promoNote, tracking, trackingLabel } from "../data/precios";
 import { services } from "../data/services";
 import { absoluteUrl, homeDescription, site, siteSummary } from "../config/site";
 import { isNoindexPath } from "../config/indexing.mjs";
@@ -131,7 +131,7 @@ export async function renderLlmsTxt(): Promise<string> {
     link(
       "Precios",
       "/precios",
-      "Cuotas mensuales de mensajería corporativa: Plan Uno B/.199.00, Plan Plus B/.499.00 y Plan Dedicado B/.1,499.00.",
+      "Cuotas mensuales de mensajería corporativa: Zappy Empresarial Uno B/.199.00, Zappy Empresarial Plus B/.499.00 y Zappy Mensajero Dedicado B/.1,499.00. Zappy A tu medida no tiene cuota publicada.",
     ),
     link(
       "Cobertura",
@@ -250,6 +250,14 @@ export async function renderLlmsFullTxt(): Promise<string> {
       `${trackingLabel}: ${tracking}`,
       "",
     ]),
+    `### ${customPlan.name}`,
+    "",
+    "Sin cuota publicada.",
+    "",
+    customPlan.lead,
+    "",
+    ...customPlan.questions.map((question) => `- ${question}`),
+    "",
     `### ${promoHeading}`,
     "",
     ...plans.flatMap((plan) => [`**${plan.name}.** ${plan.promo.join(" ")}`, ""]),

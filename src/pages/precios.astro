@@ -3,6 +3,7 @@ import Base from "../layouts/Base.astro";
 import Breadcrumbs from "../components/Breadcrumbs.astro";
 import { whatsappHref } from "../config/site";
 import {
+  customPlan,
   plans,
   pricingDescription,
   pricingTitle,
@@ -41,15 +42,17 @@ const jsonLd = graph(
   <section class="band band-white section" aria-labelledby="planes">
     <div class="wrap">
       <h2 class="h2" id="planes">Planes</h2>
-      <div class="plan-grid">
+      <div class="plan-grid plan-grid-4">
         {
           plans.map((plan) => (
             <article class:list={["card", "card-white", "plan-card", plan.highlighted && "is-highlighted"]}>
               {plan.highlighted && <p class="plan-badge">Más solicitado</p>}
               <h3>{plan.name}</h3>
-              <p class="plan-price">
-                {plan.monthly.display}<span>/mes</span>
-              </p>
+              <div class="plan-price-slot">
+                <p class="plan-price">
+                  {plan.monthly.display}<span>/mes</span>
+                </p>
+              </div>
               <a
                 class:list={["btn", "plan-cta", plan.highlighted ? "btn-cta" : "btn-ghost"]}
                 href={whatsappHref(plan.whatsappMessage)}
@@ -89,6 +92,23 @@ const jsonLd = graph(
             </article>
           ))
         }
+        <article class="card card-white plan-card">
+          <h3>{customPlan.name}</h3>
+          <div class="plan-price-slot">
+            <p class="plan-price" aria-hidden="true"></p>
+          </div>
+          <a class="btn plan-cta btn-ghost" href={whatsappHref(customPlan.whatsappMessage)}>
+            {customPlan.ctaLabel}
+          </a>
+          <div class="plan-custom">
+            <p class="plan-custom-lead">{customPlan.lead}</p>
+            <ul>
+              {customPlan.questions.map((question) => (
+                <li>{question}</li>
+              ))}
+            </ul>
+          </div>
+        </article>
       </div>
     </div>
   </section>
@@ -98,7 +118,7 @@ const jsonLd = graph(
       <div class="section-head">
         <h2 class="h2" id="promo">{promoHeading}</h2>
       </div>
-      <div class="plan-grid">
+      <div class="plan-grid plan-grid-promo">
         {
           plans.map((plan) => (
             <article class:list={["card", "card-white", plan.highlighted && "is-highlighted"]}>

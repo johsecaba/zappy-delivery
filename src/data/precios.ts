@@ -1,6 +1,7 @@
 /**
  * Precios publicados de mensajería corporativa.
- * Los montos y el texto salen de la tabla entregada. No agregar planes ni tarifas.
+ * Los montos salen de la tabla entregada. No inventar cuotas.
+ * Zappy A tu medida no tiene precio publicado.
  */
 
 export type PlanPrice = {
@@ -25,6 +26,15 @@ export type PricePlan = {
   whatsappMessage: string;
 };
 
+export type CustomPlan = {
+  id: "medida";
+  name: string;
+  lead: string;
+  questions: readonly string[];
+  ctaLabel: string;
+  whatsappMessage: string;
+};
+
 export const trackingLabel = "Seguimiento";
 export const tracking = "Monitoreo por Zappy que libera tu tiempo.";
 
@@ -39,7 +49,7 @@ const freeReturn = "Incluye retorno de documentos gratis.";
 export const plans: PricePlan[] = [
   {
     id: "uno",
-    name: "Plan Uno",
+    name: "Zappy Empresarial Uno",
     highlighted: false,
     monthly: { amount: "199.00", currency: "PAB", display: "B/.199.00" },
     diligencias: "40",
@@ -56,11 +66,11 @@ export const plans: PricePlan[] = [
     },
     ctaLabel: "Consultar Plan Uno",
     whatsappMessage:
-      "Hola, quiero consultar el Plan Uno de mensajería corporativa con Zappy Delivery.",
+      "Hola, quiero consultar Zappy Empresarial Uno de mensajería corporativa con Zappy Delivery.",
   },
   {
     id: "plus",
-    name: "Plan Plus",
+    name: "Zappy Empresarial Plus",
     highlighted: true,
     monthly: { amount: "499.00", currency: "PAB", display: "B/.499.00" },
     diligencias: "120",
@@ -77,11 +87,11 @@ export const plans: PricePlan[] = [
     },
     ctaLabel: "Consultar Plan Plus",
     whatsappMessage:
-      "Hola, quiero consultar el Plan Plus de mensajería corporativa con Zappy Delivery.",
+      "Hola, quiero consultar Zappy Empresarial Plus de mensajería corporativa con Zappy Delivery.",
   },
   {
     id: "dedicado",
-    name: "Plan Dedicado",
+    name: "Zappy Mensajero Dedicado",
     highlighted: false,
     monthly: { amount: "1499.00", currency: "PAB", display: "B/.1,499.00" },
     diligencias: "Todo el día laboral",
@@ -91,11 +101,26 @@ export const plans: PricePlan[] = [
     promo: ["3 días adicionales sin costo."],
     ctaLabel: "Consultar Plan Dedicado",
     whatsappMessage:
-      "Hola, quiero consultar el Plan Dedicado de mensajería corporativa con Zappy Delivery.",
+      "Hola, quiero consultar Zappy Mensajero Dedicado de mensajería corporativa con Zappy Delivery.",
   },
 ];
+
+export const customPlan: CustomPlan = {
+  id: "medida",
+  name: "Zappy A tu medida",
+  lead: "Dinos tus requerimientos",
+  questions: [
+    "¿Cuántas diligencias requieres?",
+    "¿A qué zonas o destinos?",
+    "¿De qué tamaño son tus paquetes?",
+    "¿Qué experiencia quieres brindar a tus clientes?",
+  ],
+  ctaLabel: "Consultar Plan A la Medida",
+  whatsappMessage:
+    "Hola, quiero consultar Zappy A tu medida de mensajería corporativa con Zappy Delivery.",
+};
 
 export const pricingTitle = "Precios de mensajería corporativa en Panamá | Zappy Delivery";
 
 export const pricingDescription =
-  "Planes de mensajería corporativa en Panamá: Plan Uno B/.199.00, Plan Plus B/.499.00 y Plan Dedicado B/.1,499.00 al mes. Promo de cliente nuevo por pago adelantado.";
+  "Planes de mensajería corporativa en Panamá: Zappy Empresarial Uno B/.199.00, Zappy Empresarial Plus B/.499.00 y Zappy Mensajero Dedicado B/.1,499.00 al mes. Promo de cliente nuevo por pago adelantado.";
