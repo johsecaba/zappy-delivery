@@ -131,7 +131,7 @@ export async function renderLlmsTxt(): Promise<string> {
     link(
       "Precios",
       "/precios",
-      "Cuotas mensuales de mensajería corporativa: Plan Uno $199.00, Plan Plus $499.00 y Plan Dedicado $1,499.00.",
+      "Cuotas mensuales de mensajería corporativa: Plan Uno B/.199.00, Plan Plus B/.499.00 y Plan Dedicado B/.1,499.00.",
     ),
     link(
       "Cobertura",

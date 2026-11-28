@@ -5,7 +5,7 @@
 
 export type PlanPrice = {
   amount: string;
-  currency: "USD" | "PAB";
+  currency: "PAB";
   display: string;
 };
 
@@ -41,17 +41,17 @@ export const plans: PricePlan[] = [
     id: "uno",
     name: "Plan Uno",
     highlighted: false,
-    monthly: { amount: "199.00", currency: "USD", display: "$199.00" },
+    monthly: { amount: "199.00", currency: "PAB", display: "B/.199.00" },
     diligencias: "40",
-    perDiligencia: { amount: "4.98", currency: "USD", display: "$4.98" },
+    perDiligencia: { amount: "4.98", currency: "PAB", display: "B/.4.98" },
     shipping: documents,
     evidence: signature,
     returns: freeReturn,
-    promo: ["10 entregas adicionales gratis.", "Primer mes: B/. 179.10 x 50 diligencias."],
+    promo: ["10 entregas adicionales gratis.", "Primer mes: B/.179.10 x 50 diligencias."],
     promoPrice: {
       amount: "179.10",
       currency: "PAB",
-      display: "B/. 179.10",
+      display: "B/.179.10",
       unitText: "primer mes, 50 diligencias",
     },
     ctaLabel: "Consultar Plan Uno",
@@ -62,17 +62,17 @@ export const plans: PricePlan[] = [
     id: "plus",
     name: "Plan Plus",
     highlighted: true,
-    monthly: { amount: "499.00", currency: "USD", display: "$499.00" },
+    monthly: { amount: "499.00", currency: "PAB", display: "B/.499.00" },
     diligencias: "120",
-    perDiligencia: { amount: "4.16", currency: "USD", display: "$4.16" },
+    perDiligencia: { amount: "4.16", currency: "PAB", display: "B/.4.16" },
     shipping: documents,
     evidence: signature,
     returns: freeReturn,
-    promo: ["20 entregas adicionales gratis.", "Primer mes: B/. 449.10 x 140 diligencias."],
+    promo: ["20 entregas adicionales gratis.", "Primer mes: B/.449.10 x 140 diligencias."],
     promoPrice: {
       amount: "449.10",
       currency: "PAB",
-      display: "B/. 449.10",
+      display: "B/.449.10",
       unitText: "primer mes, 140 diligencias",
     },
     ctaLabel: "Consultar Plan Plus",
@@ -83,7 +83,7 @@ export const plans: PricePlan[] = [
     id: "dedicado",
     name: "Plan Dedicado",
     highlighted: false,
-    monthly: { amount: "1499.00", currency: "USD", display: "$1,499.00" },
+    monthly: { amount: "1499.00", currency: "PAB", display: "B/.1,499.00" },
     diligencias: "Todo el día laboral",
     shipping: "Capacitado y presentado para brindar profesionalismo.",
     evidence: "Alta adecuación a tus necesidades específicas.",
@@ -98,4 +98,4 @@ export const plans: PricePlan[] = [
 export const pricingTitle = "Precios de mensajería corporativa en Panamá | Zappy Delivery";
 
 export const pricingDescription =
-  "Planes de mensajería corporativa en Panamá: Plan Uno $199.00, Plan Plus $499.00 y Plan Dedicado $1,499.00 al mes. Promo de cliente nuevo por pago adelantado.";
+  "Planes de mensajería corporativa en Panamá: Plan Uno B/.199.00, Plan Plus B/.499.00 y Plan Dedicado B/.1,499.00 al mes. Promo de cliente nuevo por pago adelantado.";
