@@ -727,13 +727,19 @@ ol {
 
 .plan-grid {
   display: grid;
-  gap: 16px;
-  margin-top: 24px;
+  gap: 28px 16px;
+  margin-top: 32px;
 }
 
 .plan-card {
+  position: relative;
+  overflow: visible;
   height: 100%;
   container-type: inline-size;
+  display: flex;
+  flex-direction: column;
+  padding-left: 20px;
+  padding-right: 20px;
 }
 
 .plan-card.is-highlighted,
@@ -741,21 +747,59 @@ ol {
   border: 2px solid var(--color-primary);
 }
 
-.plan-price {
-  display: flex;
-  align-items: baseline;
-  white-space: nowrap;
-  font-size: clamp(30px, 11cqi, 44px);
+.plan-badge {
+  position: absolute;
+  top: 0;
+  left: 20px;
+  z-index: 1;
+  transform: translateY(-50%);
+  margin: 0;
+  padding: 6px 12px;
+  border-radius: var(--radius-pill);
+  background: var(--color-orange);
+  color: var(--color-navy);
+  font-size: var(--text-caption);
   font-weight: 700;
-  line-height: 1.1;
-  letter-spacing: -0.02em;
+  letter-spacing: 0.04em;
+  line-height: 1.2;
+  text-transform: uppercase;
 }
 
-.plan-price span {
-  font-size: 0.5em;
+.plan-card > h3 {
+  min-height: 1.33em;
+}
+
+.plan-card .plan-price {
+  display: flex;
+  align-items: baseline;
+  gap: 0.25em;
+  white-space: nowrap;
+  margin: 4px 0 8px;
+  font-size: clamp(2.5rem, 10cqi, 3rem);
+  font-weight: 700;
+  line-height: 1.05;
+  letter-spacing: -0.03em;
+}
+
+.plan-card .plan-price span {
+  font-size: 0.42em;
   font-weight: 500;
   letter-spacing: 0;
+  line-height: 1;
   color: var(--color-muted);
+}
+
+.plan-card > .plan-cta {
+  width: 100%;
+  margin-top: 4px;
+  min-height: 48px;
+  white-space: nowrap;
+}
+
+.plan-card .plan-rows {
+  margin: 8px 0 0;
+  padding-top: 20px;
+  border-top: 1px solid var(--color-hairline);
 }
 
 .plan-rows dt {
@@ -779,10 +823,6 @@ ol {
 
 .plan-rows dd {
   margin: 0;
-}
-
-.plan-card .btn {
-  margin-top: auto;
 }
 
 @media (min-width: 900px) {

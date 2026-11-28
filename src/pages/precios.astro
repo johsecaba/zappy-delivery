@@ -45,10 +45,17 @@ const jsonLd = graph(
         {
           plans.map((plan) => (
             <article class:list={["card", "card-white", "plan-card", plan.highlighted && "is-highlighted"]}>
+              {plan.highlighted && <p class="plan-badge">Más solicitado</p>}
               <h3>{plan.name}</h3>
               <p class="plan-price">
                 {plan.monthly.display}<span>/mes</span>
               </p>
+              <a
+                class:list={["btn", "plan-cta", plan.highlighted ? "btn-cta" : "btn-ghost"]}
+                href={whatsappHref(plan.whatsappMessage)}
+              >
+                {plan.ctaLabel}
+              </a>
               <dl class="plan-rows">
                 <div>
                   <dt>Diligencias</dt>
@@ -79,9 +86,6 @@ const jsonLd = graph(
                   <dd>{tracking}</dd>
                 </div>
               </dl>
-              <a class="btn btn-cta" href={whatsappHref(plan.whatsappMessage)}>
-                {plan.ctaLabel}
-              </a>
             </article>
           ))
         }
