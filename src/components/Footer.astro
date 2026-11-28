@@ -39,22 +39,13 @@ const year = new Date().getFullYear();
           ))
         }
       </ul>
-      <p class="footer-kicker">Zappy Express y Business</p>
-      <ul>
-        {
-          servicesInGroup("productos").map((service) => (
-            <li>
-              <a href={`/servicios/${service.slug}`}>{service.menuLabel}</a>
-            </li>
-          ))
-        }
-      </ul>
     </div>
     <div>
       <h2>Empresa</h2>
       <ul>
         <li><a href="/empresas">Por qué Zappy</a></li>
         <li><a href="/cobertura">Cobertura</a></li>
+        <li><a href="/precios">Precios</a></li>
         <li><a href="/zappypoints">ZappyPoints</a></li>
         <li><a href="/blog">Blog</a></li>
         <li><a href="/preguntas-frecuentes">Preguntas frecuentes</a></li>

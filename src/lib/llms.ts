@@ -3,6 +3,7 @@ import { categories } from "../data/blog";
 import { cityZones, interiorCities } from "../data/coverage";
 import { faqs } from "../data/faq";
 import { landings } from "../data/landings";
+import { plans, promoHeading, promoNote, tracking, trackingLabel } from "../data/precios";
 import { services } from "../data/services";
 import { absoluteUrl, homeDescription, site, siteSummary } from "../config/site";
 import { isNoindexPath } from "../config/indexing.mjs";
@@ -120,12 +121,17 @@ export async function renderLlmsTxt(): Promise<string> {
     link(
       "Servicios",
       "/servicios",
-      "Mensajería corporativa, bancaria y para comercios, más Zappy Express y Zappy Business.",
+      "Mensajería corporativa, bancaria y para comercios.",
     ),
     link(
       "Empresas",
       "/empresas",
       "Mensajería corporativa y última milla para empresas en Ciudad de Panamá, con misión, visión y tablero de operación.",
+    ),
+    link(
+      "Precios",
+      "/precios",
+      "Cuotas mensuales de mensajería corporativa: Plan Uno $199.00, Plan Plus $499.00 y Plan Dedicado $1,499.00.",
     ),
     link(
       "Cobertura",
@@ -140,7 +146,7 @@ export async function renderLlmsTxt(): Promise<string> {
     link(
       "Preguntas frecuentes",
       "/preguntas-frecuentes",
-      "Cobertura, mensajería, envíos al interior, Zappy Express, ZappyPoints, seguro y contacto.",
+      "Cobertura, mensajería, envíos al interior, ZappyPoints, seguro y contacto.",
     ),
     link(
       "Blog",
@@ -186,7 +192,7 @@ export async function renderLlmsFullTxt(): Promise<string> {
     "",
     `> ${siteSummary()}`,
     "",
-    `Texto ampliado para asistentes. Repite el contenido publicado de los servicios, las preguntas frecuentes y la cobertura. No agrega montos de tarifa, dirección de calle ni reseñas que ${site.name} no publica. El horario de la mensajería corporativa es de ${site.serviceHours}`,
+    `Texto ampliado para asistentes. Repite el contenido publicado de los servicios, los precios de mensajería corporativa, las preguntas frecuentes y la cobertura. No agrega otras tarifas, dirección de calle ni reseñas que ${site.name} no publica. El horario de la mensajería corporativa es de ${site.serviceHours}`,
     "",
     `- Sitio: ${site.url}`,
     `- Índice: ${absoluteUrl("/llms.txt")}`,
@@ -226,6 +232,29 @@ export async function renderLlmsFullTxt(): Promise<string> {
   }
 
   lines.push(
+    "## Precios",
+    "",
+    absoluteUrl("/precios"),
+    "",
+    "Cuota mensual de los planes de mensajería corporativa.",
+    "",
+    ...plans.flatMap((plan) => [
+      `### ${plan.name}`,
+      "",
+      `Cuota mensual: ${plan.monthly.display}.`,
+      `Diligencias: ${plan.diligencias}.`,
+      ...(plan.perDiligencia ? [`Tarifa/diligencia: ${plan.perDiligencia.display}.`] : []),
+      `Tipo de envío: ${plan.shipping}`,
+      `Evidencia: ${plan.evidence}`,
+      `Retorno: ${plan.returns}`,
+      `${trackingLabel}: ${tracking}`,
+      "",
+    ]),
+    `### ${promoHeading}`,
+    "",
+    ...plans.flatMap((plan) => [`**${plan.name}.** ${plan.promo.join(" ")}`, ""]),
+    `Nota: ${promoNote}`,
+    "",
     "## ZappyPoints",
     "",
     absoluteUrl("/zappypoints"),

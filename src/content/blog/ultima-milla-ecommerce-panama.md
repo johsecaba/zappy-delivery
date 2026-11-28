@@ -1,6 +1,6 @@
 ---
 title: "Última milla para negocios en Panamá: qué dejar listo antes de despachar"
-description: "Cómo coordinar delivery para un negocio en Panamá. Direcciones, fotos, avisos, Express frente a Business y lo que un courier no publica en la web."
+description: "Cómo coordinar delivery para un negocio en Panamá. Direcciones, fotos, avisos y lo que un courier no publica en la web."
 pubDate: 2026-11-04
 updatedDate: 2026-11-21
 category: operaciones
@@ -36,11 +36,11 @@ Cuando falle una entrega, deje escrito qué hace la tienda: ¿reintento, retorno
 
 No mezcle las dos operaciones en la misma conversación.
 
-[Zappy Express](/servicios/zappy-express) es un remitente y muchas direcciones: de la sucursal al cliente final, con guía individual, asignación y evidencia digital. Encaja con el e-commerce del día.
+Si el pedido sale de la tienda hacia varios clientes, el servicio es [entregas para comercios y e-commerce](/servicios/entregas-comercios-ecommerce): un remitente y muchas direcciones, con cuidado del producto y seguimiento del recorrido.
 
-[Zappy Business](/servicios/zappy-business) es muchos paquetes hacia un mismo destino: del almacén a las sucursales, con horario fijo y rebalanceo de inventario. Encaja con surtir tiendas, no con el pedido de un comprador en Costa del Este.
+Si muchos bultos van de la bodega a un mismo lugar, o el traslado es entre sucursales, coordínelo con [mensajería corporativa](/servicios/mensajeria-corporativa). Ese caso no es el pedido de un comprador en Costa del Este.
 
-Si esta semana hace las dos cosas, pida dos coordinaciones. El vehículo y la guía no se parecen.
+Si esta semana hace las dos cosas, pida dos coordinaciones. El vehículo no es el mismo cuando el bulto no cabe en una moto.
 
 ## Volumen y lo que la web no dice
 

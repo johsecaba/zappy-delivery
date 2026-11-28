@@ -1,0 +1,111 @@
+---
+import Base from "../layouts/Base.astro";
+import Breadcrumbs from "../components/Breadcrumbs.astro";
+import { whatsappHref } from "../config/site";
+import {
+  plans,
+  pricingDescription,
+  pricingTitle,
+  promoHeading,
+  promoNote,
+  tracking,
+  trackingLabel,
+} from "../data/precios";
+import { breadcrumbNode, graph, organizationNode, pricingNode } from "../lib/schema";
+
+const crumbs = [
+  { name: "Inicio", path: "/" },
+  { name: "Precios" },
+];
+
+const jsonLd = graph(
+  organizationNode(),
+  pricingNode(),
+  breadcrumbNode([
+    { name: "Inicio", path: "/" },
+    { name: "Precios", path: "/precios" },
+  ]),
+);
+---
+
+<Base title={pricingTitle} description={pricingDescription} jsonLd={jsonLd}>
+  <section class="band band-sky page-hero">
+    <div class="wrap">
+      <Breadcrumbs items={crumbs} />
+      <p class="eyebrow">Mensajería corporativa</p>
+      <h1 class="h1">Precios de mensajería corporativa.</h1>
+      <p class="lede">Cuota mensual de los planes en Panamá.</p>
+    </div>
+  </section>
+
+  <section class="band band-white section" aria-labelledby="planes">
+    <div class="wrap">
+      <h2 class="h2" id="planes">Planes</h2>
+      <div class="plan-grid">
+        {
+          plans.map((plan) => (
+            <article class:list={["card", "card-white", "plan-card", plan.highlighted && "is-highlighted"]}>
+              <h3>{plan.name}</h3>
+              <p class="plan-price">
+                {plan.monthly.display}
+                <span>Cuota mensual</span>
+              </p>
+              <dl class="plan-rows">
+                <div>
+                  <dt>Diligencias</dt>
+                  <dd>{plan.diligencias}</dd>
+                </div>
+                {
+                  plan.perDiligencia && (
+                    <div>
+                      <dt>Tarifa/diligencia</dt>
+                      <dd>{plan.perDiligencia.display}</dd>
+                    </div>
+                  )
+                }
+                <div>
+                  <dt>Tipo de envío</dt>
+                  <dd>{plan.shipping}</dd>
+                </div>
+                <div>
+                  <dt>Evidencia</dt>
+                  <dd>{plan.evidence}</dd>
+                </div>
+                <div>
+                  <dt>Retorno</dt>
+                  <dd>{plan.returns}</dd>
+                </div>
+                <div>
+                  <dt>{trackingLabel}</dt>
+                  <dd>{tracking}</dd>
+                </div>
+              </dl>
+              <a class="btn btn-cta" href={whatsappHref(plan.whatsappMessage)}>
+                {plan.ctaLabel}
+              </a>
+            </article>
+          ))
+        }
+      </div>
+    </div>
+  </section>
+
+  <section class="band band-mist section" aria-labelledby="promo">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 class="h2" id="promo">{promoHeading}</h2>
+      </div>
+      <div class="plan-grid">
+        {
+          plans.map((plan) => (
+            <article class:list={["card", "card-white", plan.highlighted && "is-highlighted"]}>
+              <h3>{plan.name}</h3>
+              {plan.promo.map((line) => <p>{line}</p>)}
+            </article>
+          ))
+        }
+      </div>
+      <p class="note">Nota: {promoNote}</p>
+    </div>
+  </section>
+</Base>

@@ -3,7 +3,7 @@ export type ServicePoint = {
   body: string;
 };
 
-export type MenuGroup = "mensajeria" | "productos";
+export type MenuGroup = "mensajeria";
 
 export type Service = {
   slug: string;
@@ -78,74 +78,6 @@ export const services: Service[] = [
     whatsappMessage:
       "Hola, quiero hablar sobre entregas para mi comercio o e-commerce con Zappy Delivery.",
     dedicated: true,
-  },
-  {
-    slug: "zappy-express",
-    name: "Zappy Express",
-    menuLabel: "Zappy Express",
-    menuGroup: "productos",
-    summary: "De la sucursal al cliente final, cada paquete con su guía.",
-    h1: "Zappy Express: un remitente, muchos destinos",
-    title: "Zappy Express: de la sucursal a muchos clientes | Zappy",
-    description:
-      "Zappy Express es mensajería en moto: paquetes de un remitente a muchas direcciones en Panamá, con guía individual y evidencia digital.",
-    eyebrow: "Un origen, muchos destinos",
-    intro:
-      "Zappy Express reparte paquetes individuales a múltiples destinos, de la sucursal al cliente final. En la ciudad esa ruta es mensajería en moto: sirve cuando una sola operación despacha muchas direcciones distintas.",
-    points: [
-      {
-        title: "Guía individual",
-        body: "Registro inmediato y guía por paquete, no un bulto único para toda la ruta.",
-      },
-      {
-        title: "Operación con horario",
-        body: "Personal calificado, horarios establecidos, planificación predecible y trabajo continuo.",
-      },
-      {
-        title: "Cada paso visible",
-        body: "Asignación inmediata, visibilidad en tiempo real, confirmación de cada paso y evidencia digital.",
-      },
-      {
-        title: "De la venta a la entrega",
-        body: "El recorrido que muestra el sitio pasa por venta, recolecta, registro, asignación y envío. En la ciudad, el tramo final lo hace un mensajero en moto.",
-      },
-    ],
-    whatsappMessage:
-      "Hola, quiero información sobre Zappy Express para enviar de mi sucursal a muchos clientes.",
-  },
-  {
-    slug: "zappy-business",
-    name: "Zappy Business",
-    menuLabel: "Zappy Business",
-    menuGroup: "productos",
-    summary: "Del almacén a las sucursales, varios bultos a un destino.",
-    h1: "Zappy Business: muchos paquetes, un destino",
-    title: "Zappy Business: del almacén a las sucursales | Zappy",
-    description:
-      "Zappy Business mueve muchos paquetes hacia un mismo lugar en Panamá: del almacén a sucursales, con rebalanceo de inventario y horarios fijos.",
-    eyebrow: "Muchos bultos, un lugar",
-    intro:
-      "Zappy Business es el caso contrario de Express: múltiples paquetes a un mismo destino, del almacén a las sucursales. Si el bulto cabe, el tramo urbano sale en moto. Si no cabe, el traslado es en panel o camión.",
-    points: [
-      {
-        title: "Un destino, varios bultos",
-        body: "Recolecta en sucursal y guía de paquete individual, aunque el destino de la ruta sea el mismo punto.",
-      },
-      {
-        title: "Horario fijo",
-        body: "Horarios preestablecidos y planificación predecible para surtidos frecuentes.",
-      },
-      {
-        title: "Inventario en movimiento",
-        body: "Rebalanceo de inventarios y traslados intra-red, de tienda a tienda.",
-      },
-      {
-        title: "Capacidad y ahorro",
-        body: "El sitio habla de maximizar la capacidad del vehículo, maximizar ventas y obtener ahorros. No publica porcentajes.",
-      },
-    ],
-    whatsappMessage:
-      "Hola, quiero información sobre Zappy Business para llevar mercancía de mi almacén a las sucursales.",
   },
 ];
 
