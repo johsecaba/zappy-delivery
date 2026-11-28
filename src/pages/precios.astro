@@ -47,8 +47,7 @@ const jsonLd = graph(
             <article class:list={["card", "card-white", "plan-card", plan.highlighted && "is-highlighted"]}>
               <h3>{plan.name}</h3>
               <p class="plan-price">
-                {plan.monthly.display}
-                <span>Cuota mensual</span>
+                {plan.monthly.display}<span>/mes</span>
               </p>
               <dl class="plan-rows">
                 <div>
