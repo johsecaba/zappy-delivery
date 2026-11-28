@@ -1459,7 +1459,7 @@ select:focus {
 
 @media (min-width: 1040px) {
   .nav-dd {
-    position: static;
+    position: relative;
   }
 
   .nav-dd-toggle {
@@ -1470,23 +1470,25 @@ select:focus {
   .nav-dd-panel {
     position: absolute;
     z-index: 5;
-    left: 0;
-    right: 0;
     top: 100%;
+    left: 0;
+    right: auto;
+    width: min(360px, calc(100vw - 24px));
     padding-top: 8px;
   }
 
   .nav-mega {
     grid-template-columns: 1fr;
-    gap: 24px;
-    padding: 20px;
+    gap: 12px;
+    width: 100%;
+    padding: 16px;
     background: var(--color-white);
     border: var(--border);
     border-radius: var(--radius-card);
   }
 
   .nav-mega-list {
-    grid-template-columns: repeat(3, minmax(0, 1fr));
+    grid-template-columns: 1fr;
   }
 }
 
