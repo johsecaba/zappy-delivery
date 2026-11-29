@@ -42,8 +42,43 @@
       "permanent": true
     },
     {
+      "source": "/copia-de-cotiza-tu-env%C3%ADo",
+      "destination": "/precios",
+      "permanent": true
+    },
+    {
+      "source": "/copia-de-cotiza-tu-env%C3%ADo/",
+      "destination": "/precios",
+      "permanent": true
+    },
+    {
+      "source": "/copia-de-cotiza-tu-env%c3%ado",
+      "destination": "/precios",
+      "permanent": true
+    },
+    {
+      "source": "/copia-de-cotiza-tu-env%c3%ado/",
+      "destination": "/precios",
+      "permanent": true
+    },
+    {
       "source": "/copia-de-cotiza-tu-envío",
-      "destination": "/contacto",
+      "destination": "/precios",
+      "permanent": true
+    },
+    {
+      "source": "/copia-de-cotiza-tu-envío/",
+      "destination": "/precios",
+      "permanent": true
+    },
+    {
+      "source": "/copia-de-cotiza-tu-envio",
+      "destination": "/precios",
+      "permanent": true
+    },
+    {
+      "source": "/copia-de-cotiza-tu-envio/",
+      "destination": "/precios",
       "permanent": true
     },
     {
@@ -132,8 +167,43 @@
       "permanent": true
     },
     {
+      "source": "/copia-de-qu%C3%A9-necesitas",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/copia-de-qu%C3%A9-necesitas/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/copia-de-qu%c3%a9-necesitas",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/copia-de-qu%c3%a9-necesitas/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
       "source": "/copia-de-qué-necesitas",
-      "destination": "/contacto",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/copia-de-qué-necesitas/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/copia-de-que-necesitas",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/copia-de-que-necesitas/",
+      "destination": "/",
       "permanent": true
     },
     {
@@ -187,7 +257,32 @@
       "permanent": true
     },
     {
+      "source": "/t%C3%A9rminos-y-condiciones",
+      "destination": "/terminos-y-condiciones",
+      "permanent": true
+    },
+    {
+      "source": "/t%C3%A9rminos-y-condiciones/",
+      "destination": "/terminos-y-condiciones",
+      "permanent": true
+    },
+    {
+      "source": "/t%c3%a9rminos-y-condiciones",
+      "destination": "/terminos-y-condiciones",
+      "permanent": true
+    },
+    {
+      "source": "/t%c3%a9rminos-y-condiciones/",
+      "destination": "/terminos-y-condiciones",
+      "permanent": true
+    },
+    {
       "source": "/términos-y-condiciones",
+      "destination": "/terminos-y-condiciones",
+      "permanent": true
+    },
+    {
+      "source": "/términos-y-condiciones/",
       "destination": "/terminos-y-condiciones",
       "permanent": true
     },
