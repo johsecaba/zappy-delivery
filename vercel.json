@@ -42,8 +42,63 @@
       "permanent": true
     },
     {
+      "source": "/copia-de-cotiza-tu-env%C3%ADo",
+      "destination": "/precios",
+      "permanent": true
+    },
+    {
+      "source": "/copia-de-cotiza-tu-env%C3%ADo/",
+      "destination": "/precios",
+      "permanent": true
+    },
+    {
+      "source": "/copia-de-cotiza-tu-env%c3%ado",
+      "destination": "/precios",
+      "permanent": true
+    },
+    {
+      "source": "/copia-de-cotiza-tu-env%c3%ado/",
+      "destination": "/precios",
+      "permanent": true
+    },
+    {
       "source": "/copia-de-cotiza-tu-envío",
-      "destination": "/contacto",
+      "destination": "/precios",
+      "permanent": true
+    },
+    {
+      "source": "/copia-de-cotiza-tu-envío/",
+      "destination": "/precios",
+      "permanent": true
+    },
+    {
+      "source": "/copia-de-cotiza-tu-envio",
+      "destination": "/precios",
+      "permanent": true
+    },
+    {
+      "source": "/copia-de-cotiza-tu-envio/",
+      "destination": "/precios",
+      "permanent": true
+    },
+    {
+      "source": "/copia-de-mensajer%C3%ADa-corporativa",
+      "destination": "/servicios/mensajeria-corporativa",
+      "permanent": true
+    },
+    {
+      "source": "/copia-de-mensajer%C3%ADa-corporativa/",
+      "destination": "/servicios/mensajeria-corporativa",
+      "permanent": true
+    },
+    {
+      "source": "/copia-de-mensajer%c3%ada-corporativa",
+      "destination": "/servicios/mensajeria-corporativa",
+      "permanent": true
+    },
+    {
+      "source": "/copia-de-mensajer%c3%ada-corporativa/",
+      "destination": "/servicios/mensajeria-corporativa",
       "permanent": true
     },
     {
@@ -52,8 +107,58 @@
       "permanent": true
     },
     {
+      "source": "/copia-de-mensajería-corporativa/",
+      "destination": "/servicios/mensajeria-corporativa",
+      "permanent": true
+    },
+    {
+      "source": "/copia-de-mensajeria-corporativa",
+      "destination": "/servicios/mensajeria-corporativa",
+      "permanent": true
+    },
+    {
+      "source": "/copia-de-mensajeria-corporativa/",
+      "destination": "/servicios/mensajeria-corporativa",
+      "permanent": true
+    },
+    {
+      "source": "/copia-de-pol%C3%ADticas-de-privacidad",
+      "destination": "/aviso-de-privacidad",
+      "permanent": true
+    },
+    {
+      "source": "/copia-de-pol%C3%ADticas-de-privacidad/",
+      "destination": "/aviso-de-privacidad",
+      "permanent": true
+    },
+    {
+      "source": "/copia-de-pol%c3%adticas-de-privacidad",
+      "destination": "/aviso-de-privacidad",
+      "permanent": true
+    },
+    {
+      "source": "/copia-de-pol%c3%adticas-de-privacidad/",
+      "destination": "/aviso-de-privacidad",
+      "permanent": true
+    },
+    {
       "source": "/copia-de-políticas-de-privacidad",
-      "destination": "/preguntas-frecuentes",
+      "destination": "/aviso-de-privacidad",
+      "permanent": true
+    },
+    {
+      "source": "/copia-de-políticas-de-privacidad/",
+      "destination": "/aviso-de-privacidad",
+      "permanent": true
+    },
+    {
+      "source": "/copia-de-politicas-de-privacidad",
+      "destination": "/aviso-de-privacidad",
+      "permanent": true
+    },
+    {
+      "source": "/copia-de-politicas-de-privacidad/",
+      "destination": "/aviso-de-privacidad",
       "permanent": true
     },
     {
@@ -62,8 +167,43 @@
       "permanent": true
     },
     {
+      "source": "/copia-de-qu%C3%A9-necesitas",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/copia-de-qu%C3%A9-necesitas/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/copia-de-qu%c3%a9-necesitas",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/copia-de-qu%c3%a9-necesitas/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
       "source": "/copia-de-qué-necesitas",
-      "destination": "/contacto",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/copia-de-qué-necesitas/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/copia-de-que-necesitas",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/copia-de-que-necesitas/",
+      "destination": "/",
       "permanent": true
     },
     {
@@ -117,7 +257,32 @@
       "permanent": true
     },
     {
+      "source": "/t%C3%A9rminos-y-condiciones",
+      "destination": "/terminos-y-condiciones",
+      "permanent": true
+    },
+    {
+      "source": "/t%C3%A9rminos-y-condiciones/",
+      "destination": "/terminos-y-condiciones",
+      "permanent": true
+    },
+    {
+      "source": "/t%c3%a9rminos-y-condiciones",
+      "destination": "/terminos-y-condiciones",
+      "permanent": true
+    },
+    {
+      "source": "/t%c3%a9rminos-y-condiciones/",
+      "destination": "/terminos-y-condiciones",
+      "permanent": true
+    },
+    {
       "source": "/términos-y-condiciones",
+      "destination": "/terminos-y-condiciones",
+      "permanent": true
+    },
+    {
+      "source": "/términos-y-condiciones/",
       "destination": "/terminos-y-condiciones",
       "permanent": true
     },
