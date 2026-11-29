@@ -87,8 +87,43 @@
       "permanent": true
     },
     {
+      "source": "/copia-de-pol%C3%ADticas-de-privacidad",
+      "destination": "/aviso-de-privacidad",
+      "permanent": true
+    },
+    {
+      "source": "/copia-de-pol%C3%ADticas-de-privacidad/",
+      "destination": "/aviso-de-privacidad",
+      "permanent": true
+    },
+    {
+      "source": "/copia-de-pol%c3%adticas-de-privacidad",
+      "destination": "/aviso-de-privacidad",
+      "permanent": true
+    },
+    {
+      "source": "/copia-de-pol%c3%adticas-de-privacidad/",
+      "destination": "/aviso-de-privacidad",
+      "permanent": true
+    },
+    {
       "source": "/copia-de-políticas-de-privacidad",
-      "destination": "/preguntas-frecuentes",
+      "destination": "/aviso-de-privacidad",
+      "permanent": true
+    },
+    {
+      "source": "/copia-de-políticas-de-privacidad/",
+      "destination": "/aviso-de-privacidad",
+      "permanent": true
+    },
+    {
+      "source": "/copia-de-politicas-de-privacidad",
+      "destination": "/aviso-de-privacidad",
+      "permanent": true
+    },
+    {
+      "source": "/copia-de-politicas-de-privacidad/",
+      "destination": "/aviso-de-privacidad",
       "permanent": true
     },
     {
