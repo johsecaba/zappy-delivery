@@ -3,7 +3,7 @@ import { Image } from "astro:assets";
 import Base from "../layouts/Base.astro";
 import FaqList from "../components/FaqList.astro";
 import Illustration from "../components/Illustration.astro";
-import { homeDescription, site, siteSummary, whatsappHref } from "../config/site";
+import { homeDescription, site, whatsappHref } from "../config/site";
 import { services } from "../data/services";
 import { homeFaqs } from "../data/faq";
 import { cityZones } from "../data/coverage";
@@ -43,7 +43,11 @@ const jsonLd = graph(organizationNode(), websiteNode(), faqNode(homeFaqs, "/"));
       <div>
         <p class="eyebrow">Courier B2B · {site.city}</p>
         <h1 class="display">Mensajería en moto para empresas en Panamá.</h1>
-        <p class="lede">{siteSummary()}</p>
+        <p class="lede">
+          Coordinamos el retiro y la entrega de documentos, paquetes y pedidos de
+          comercios en Ciudad de Panamá. Solicite una diligencia puntual o cuéntenos
+          las necesidades de entrega de su empresa.
+        </p>
         <div class="cta-row">
           <a class="btn btn-cta" href={whatsappHref()}>Escribir por WhatsApp</a>
           <a class="btn btn-ghost" href="/servicios">Ver servicios</a>
@@ -98,9 +102,9 @@ const jsonLd = graph(organizationNode(), websiteNode(), faqNode(homeFaqs, "/"));
       <div>
         <h2 class="h2">Un tablero para ver la operación.</h2>
         <p class="lede" style="margin-top: 16px;">
-          Zappy describe un sistema de operaciones para planificar y controlar la
-          última milla. Quien usa el servicio tiene un tablero y puede seguir el
-          proceso, con avisos cuando hay un caso especial.
+          Dé seguimiento a sus entregas desde un solo tablero. Consulte el avance
+          de cada envío y reciba notificaciones sobre entregas realizadas y
+          novedades durante el recorrido.
         </p>
         <ul class="feature-list" style="margin-top: 20px;">
           <li>
@@ -134,9 +138,9 @@ const jsonLd = graph(organizationNode(), websiteNode(), faqNode(homeFaqs, "/"));
       <div class="section-head">
         <h2 class="h2" id="aliado">Entregas exitosas.</h2>
         <p>
-          El sitio actual dice que sus clientes cuentan con un buen aliado para
-          el negocio y muestra estas marcas en la galería. No publica testimonios
-          ni cifras de esos comercios.
+          Conectamos a los comercios con sus clientes mediante entregas que cuidan
+          el producto y representan a su marca. Conozca algunos de los negocios
+          que confían en Zappy.
         </p>
       </div>
       <div class="logo-grid">
