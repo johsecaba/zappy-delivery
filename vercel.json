@@ -47,7 +47,32 @@
       "permanent": true
     },
     {
+      "source": "/copia-de-mensajer%C3%ADa-corporativa",
+      "destination": "/servicios/mensajeria-corporativa",
+      "permanent": true
+    },
+    {
+      "source": "/copia-de-mensajer%C3%ADa-corporativa/",
+      "destination": "/servicios/mensajeria-corporativa",
+      "permanent": true
+    },
+    {
       "source": "/copia-de-mensajería-corporativa",
+      "destination": "/servicios/mensajeria-corporativa",
+      "permanent": true
+    },
+    {
+      "source": "/copia-de-mensajería-corporativa/",
+      "destination": "/servicios/mensajeria-corporativa",
+      "permanent": true
+    },
+    {
+      "source": "/copia-de-mensajeria-corporativa",
+      "destination": "/servicios/mensajeria-corporativa",
+      "permanent": true
+    },
+    {
+      "source": "/copia-de-mensajeria-corporativa/",
       "destination": "/servicios/mensajeria-corporativa",
       "permanent": true
     },
