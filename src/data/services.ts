@@ -15,6 +15,11 @@ export type Service = {
   h1: string;
   title: string;
   description: string;
+  /**
+   * Descripción del JSON-LD cuando no debe seguir la meta description.
+   * Evita cambiar el schema de las demás páginas.
+   */
+  schemaDescription?: string;
   eyebrow: string;
   intro: string;
   points: ServicePoint[];
@@ -68,8 +73,10 @@ export const services: Service[] = [
     menuGroup: "mensajeria",
     summary: "Entregas que representan a su marca.",
     h1: "Sus productos merecen cuidado. Sus clientes, una entrega profesional.",
-    title: "Delivery para Comercios y E-commerce en Panamá | Zappy",
+    title: "Mensajería en moto para comercios y e-commerce en Panamá | Zappy",
     description:
+      "Mensajería en moto para comercios y e-commerce en Panamá. Cuidado para productos delicados, mensajeros con presentación profesional y seguimiento de pedidos.",
+    schemaDescription:
       "Entregas para comercios y e-commerce en Panamá. Cuidado para productos delicados, mensajeros con presentación profesional y seguimiento de sus pedidos.",
     eyebrow: "Entregas que representan a su marca",
     intro:
