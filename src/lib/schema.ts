@@ -46,7 +46,7 @@ function serviceEntity(service: Service) {
     "@type": "Service",
     name: service.name,
     serviceType: service.name,
-    description: service.description,
+    description: service.schemaDescription ?? service.description,
     url: absoluteUrl(`/servicios/${service.slug}`),
     provider: { "@id": organizationId },
     areaServed: areaServed("urban"),
